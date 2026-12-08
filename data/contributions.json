@@ -1,9 +1,9 @@
 {
  "user": "imabf",
- "generated_at": "2026-12-06T15:37:18Z",
- "total": 122,
- "active_days": 77,
- "current_streak": 4,
+ "generated_at": "2026-12-08T18:17:28Z",
+ "total": 123,
+ "active_days": 78,
+ "current_streak": 0,
  "longest_streak": 60,
  "best_day": {
   "date": "2026-10-03",
@@ -22,7 +22,7 @@
   "2026-09": 0,
   "2026-10": 57,
   "2026-11": 38,
-  "2026-12": 4
+  "2026-12": 5
  },
  "days": [
   {
@@ -1847,6 +1847,16 @@
   },
   {
    "date": "2026-12-06",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-07",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-08",
    "count": 0,
    "level": 0
   }
